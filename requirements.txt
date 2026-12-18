@@ -1,0 +1,12 @@
+runpod>=1.7.9
+requests>=2.31.0
+huggingface_hub>=0.29.0
+hf_transfer>=0.1.9
+ltx-core @ git+https://github.com/Lightricks/LTX-2@4f521619ae0029e8fbb64d555030c2b121a33b4f#subdirectory=packages/ltx-core
+ltx-pipelines @ git+https://github.com/Lightricks/LTX-2@4f521619ae0029e8fbb64d555030c2b121a33b4f#subdirectory=packages/ltx-pipelines
+transformers>=5.8.0,<5.15
+torchvision
+torchaudio
+av
+pillow
+numpy
