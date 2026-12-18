@@ -63,8 +63,8 @@ from a2v.audio_prep import FRAME_RATE, prepare_audio
 from a2v.calibration import DEFAULT_RESOLUTION
 from a2v.engine_support import LastFrameCapture, PhaseTimings
 from a2v.image_prep import oriented_size, prepare_image
-from a2v.lora_assets import build_lora_bank, download_lora_files
-from a2v.lora_runtime import LoraBank, lora_module_op
+from a2v.lora_assets import build_lora_bank, download_lora_files, lora_module_op
+from a2v.lora_runtime import LoraBank
 from a2v.lora_selection import normalize_loras
 from a2v.prompts import DEFAULT_PROMPT
 from a2v.seed import random_seed, validate_seed
